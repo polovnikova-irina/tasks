@@ -1,0 +1,38 @@
+.search {
+    width: 260px;
+}
+
+.buttons {
+    margin: 20px 0;
+    display: flex;
+    gap: 10px;
+}
+
+.count {
+    max-width: 120px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.cards {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(9, 120px);
+    gap: 20px;
+}
+
+.card {
+    cursor: pointer;
+}
+
+.card-img {
+    width: 120px;
+}
+
+.card-name {
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
